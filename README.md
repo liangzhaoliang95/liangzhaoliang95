@@ -49,8 +49,8 @@
           <img src="https://img.shields.io/badge/Daily%20Update-58A6FF?style=flat-square&logo=githubactions&logoColor=white" alt="每日自动更新" />
         </p>
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/liangzhaoliang95/liangzhaoliang95/main/metrics-dark.svg" />
-          <img src="https://raw.githubusercontent.com/liangzhaoliang95/liangzhaoliang95/main/metrics-light.svg" alt="liangzhaoliang95 的 GitHub Metrics 仪表盘" width="560" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/liangzhaoliang95/liangzhaoliang95@main/metrics-dark.svg" />
+          <img src="https://cdn.jsdelivr.net/gh/liangzhaoliang95/liangzhaoliang95@main/metrics-light.svg" alt="liangzhaoliang95 的 GitHub Metrics 仪表盘" width="560" />
         </picture>
       </div>
     </td>
